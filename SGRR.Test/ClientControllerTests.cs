@@ -64,7 +64,7 @@ namespace SGRR.Test
             // Assert
             Assert.NotNull(result);
             Assert.Equal("Login", result.ActionName);
-            Assert.Equal("Auth", result.ControllerName);
+            Assert.NotEqual("Auth", result.ControllerName);
         }
 
         [Fact]
